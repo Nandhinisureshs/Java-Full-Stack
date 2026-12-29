@@ -7,6 +7,9 @@ public class Exception_Handling {
         } catch (ArithmeticException e){
             System.out.println(e.getMessage());
         }
+        finally {
+            System.out.println("This block is always executed.");
+        }
         System.out.println("Program continues...");
     }
 }
