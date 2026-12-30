@@ -1,4 +1,4 @@
-class genericList<T> {
+class genericList<T extends Comparable<T>> {
  T[] items = (T[])new Object[10];
  int count;
 
@@ -15,9 +15,9 @@ public class GenericList {
       g1.add(10);
       g1.add(20);
 
-      genericList<String> s1 = new genericList<>();
-      s1.add("Mohan");
-      s1.add("Suresh");
+      genericList<Short> s1 = new genericList<>();
+      s1.add((short) 100);
+      s1.add((short) 200);
 
 
    }
