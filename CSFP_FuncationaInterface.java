@@ -10,6 +10,8 @@ public class CSFP_FuncationaInterface {
         Function<String, String> function = (String word) -> word.toUpperCase();
         Predicate<String> predicate = (String word) -> word.startsWith("J");
 
+        
+
         // String name = supplier.get();
         // consumer.accept(name);
         // String anotherValue = function.apply(name);
