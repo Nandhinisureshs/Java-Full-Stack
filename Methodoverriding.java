@@ -29,6 +29,9 @@ class Cash extends Payment {
 public class Methodoverriding {
     public static void main(String[] args) {
 
+        Payment pay = new Payment();
+        pay.pay();
+
         UPI upi = new UPI();
         upi.pay();
 
